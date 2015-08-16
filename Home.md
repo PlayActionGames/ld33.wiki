@@ -6,6 +6,10 @@
 * [Pixar Texture Library](https://community.renderman.pixar.com/article/114/library-pixar-one-twenty-eight.html)
 * [Online tools, work inside a browser](http://onlinegamedev.tumblr.com/)
 
+### LD32 - An Unconventional Weapon
+  * [Jam](http://ludumdare.com/compo/ludum-dare-32/?action=top)
+  * [Compo](http://ludumdare.com/compo/ludum-dare-32/?action=top&cat=Overall%28Jam%29)
+
 ### LD31 - Entire Game on One Screen
   * [Jam](http://ludumdare.com/compo/ludum-dare-31/?action=top)
   * [Compo](http://ludumdare.com/compo/ludum-dare-31/?action=top&cat=Overall%28Jam%29)
